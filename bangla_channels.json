@@ -1,8 +1,8 @@
 {
-  "total": 71,
+  "total": 65,
   "byCountry": {
     "Bangladesh": 20,
-    "India": 51
+    "India": 45
   },
   "channels": [
     {
@@ -267,16 +267,6 @@
       "url": "https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8"
     },
     {
-      "name": "Colors Bangla (1080p)",
-      "id": "ColorsBangla.in@SD",
-      "country": "India",
-      "resolution": 1080,
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png",
-      "group": "Entertainment",
-      "geoBlocked": false,
-      "url": "http://103.16.24.4:8083/12.m3u8"
-    },
-    {
       "name": "CTVN AKD Plus (1080p)",
       "id": "CTVNAKDPlus.in@SD",
       "country": "India",
@@ -417,16 +407,6 @@
       "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8"
     },
     {
-      "name": "NK TV Bangla (1080p)",
-      "id": "NKTVBangla.in@SD",
-      "country": "India",
-      "resolution": 1080,
-      "logo": "https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg",
-      "group": "News",
-      "geoBlocked": false,
-      "url": "https://nktv.smartstream.video/smartstream-us/nkbangla/nkbangla/playlist.m3u8"
-    },
-    {
       "name": "Onkar News (1080p)",
       "id": "OnkarNews.in@SD",
       "country": "India",
@@ -507,16 +487,6 @@
       "url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
     },
     {
-      "name": "Shiksha TV (720p)",
-      "id": "ShikshaTV.in@SD",
-      "country": "India",
-      "resolution": 720,
-      "logo": "https://play-lh.googleusercontent.com/1ibQhkMCsnXaI9LOiZH-Iyw8rM8CMVJEZAlbFphWuZApSPIp-eZsjltDlN6rqJzIonQ",
-      "group": "Culture;Education",
-      "geoBlocked": false,
-      "url": "http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8"
-    },
-    {
       "name": "Sony Aath (1080p)",
       "id": "SonyAath.in@SD",
       "country": "India",
@@ -527,16 +497,6 @@
       "url": "http://27.124.71.27/Sony_Aath/index.m3u8"
     },
     {
-      "name": "Sony Sports Ten 2 (1080p)",
-      "id": "SonySportsTen2.in@SD",
-      "country": "India",
-      "resolution": 1080,
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png",
-      "group": "Sports",
-      "geoBlocked": false,
-      "url": "http://103.16.24.4:8083/6.m3u8"
-    },
-    {
       "name": "Sony Sports Ten 3 Hindi (1080p)",
       "id": "SonySportsTen3Hindi.in@SD",
       "country": "India",
@@ -545,16 +505,6 @@
       "group": "Sports",
       "geoBlocked": false,
       "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-    },
-    {
-      "name": "Sony Yay! (1080p)",
-      "id": "SonyYay.in@SD",
-      "country": "India",
-      "resolution": 1080,
-      "logo": "https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540",
-      "group": "Animation;Kids",
-      "geoBlocked": false,
-      "url": "https://r2.amml.in/sony-yay/live.m3u8"
     },
     {
       "name": "Sristi TV (1080p)",
@@ -675,16 +625,6 @@
       "group": "Music",
       "geoBlocked": false,
       "url": "https://server.zillarbarta.com/zbmusic/index.m3u8"
-    },
-    {
-      "name": "Zee Bangla (1080p)",
-      "id": "ZeeBangla.in@SD",
-      "country": "India",
-      "resolution": 1080,
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA_HD/images/LOGO_HD/LOGO_HD_image.png",
-      "group": "Entertainment",
-      "geoBlocked": false,
-      "url": "http://103.16.24.4:8083/10.m3u8"
     },
     {
       "name": "Zee Bangla HD (720p)",
