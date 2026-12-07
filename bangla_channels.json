@@ -1,8 +1,8 @@
 {
-  "total": 65,
+  "total": 64,
   "byCountry": {
     "Bangladesh": 20,
-    "India": 45
+    "India": 44
   },
   "channels": [
     {
@@ -495,16 +495,6 @@
       "group": "Entertainment",
       "geoBlocked": false,
       "url": "http://27.124.71.27/Sony_Aath/index.m3u8"
-    },
-    {
-      "name": "Sony Sports Ten 3 Hindi (1080p)",
-      "id": "SonySportsTen3Hindi.in@SD",
-      "country": "India",
-      "resolution": 1080,
-      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-      "group": "Sports",
-      "geoBlocked": false,
-      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
     },
     {
       "name": "Sristi TV (1080p)",
