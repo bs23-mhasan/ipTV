@@ -1,8 +1,8 @@
 {
-  "total": 64,
+  "total": 63,
   "byCountry": {
     "Bangladesh": 20,
-    "India": 44
+    "India": 43
   },
   "channels": [
     {
@@ -345,16 +345,6 @@
       "group": "News",
       "geoBlocked": false,
       "url": "https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8"
-    },
-    {
-      "name": "Jalsha Movies (1080p)",
-      "id": "JalshaMovies.in@SD",
-      "country": "India",
-      "resolution": 1080,
-      "logo": "https://i.imgur.com/25eWjX2.png",
-      "group": "Movies",
-      "geoBlocked": false,
-      "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8"
     },
     {
       "name": "Kabaddi 24x7 (720p)",
