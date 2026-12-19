@@ -1,8 +1,8 @@
 {
-  "total": 63,
+  "total": 64,
   "byCountry": {
     "Bangladesh": 20,
-    "India": 43
+    "India": 44
   },
   "channels": [
     {
@@ -305,6 +305,16 @@
       "group": "Music",
       "geoBlocked": false,
       "url": "https://cdn.pishow.tv/ott/live/1456/master.m3u8"
+    },
+    {
+      "name": "Disney International HD (1080p)",
+      "id": "DisneyInternationalHD.in@SD",
+      "country": "India",
+      "resolution": 1080,
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png",
+      "group": "Kids",
+      "geoBlocked": false,
+      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8"
     },
     {
       "name": "Enterr 10 Bangla (720p)",
