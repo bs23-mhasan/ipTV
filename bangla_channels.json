@@ -1,8 +1,8 @@
 {
-  "total": 64,
+  "total": 65,
   "byCountry": {
     "Bangladesh": 20,
-    "India": 44
+    "India": 45
   },
   "channels": [
     {
@@ -305,6 +305,16 @@
       "group": "Music",
       "geoBlocked": false,
       "url": "https://cdn.pishow.tv/ott/live/1456/master.m3u8"
+    },
+    {
+      "name": "Discovery Channel (India) HD (1080p)",
+      "id": "DiscoveryChannel.in@HD",
+      "country": "India",
+      "resolution": 1080,
+      "logo": "https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540",
+      "group": "Entertainment",
+      "geoBlocked": false,
+      "url": "http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8"
     },
     {
       "name": "Disney International HD (1080p)",
